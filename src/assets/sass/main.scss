@@ -1,0 +1,17 @@
+@use '../sass/common/common.scss';
+@use '../sass/common/fonts.scss';
+@use '../../layout/Auth/Auth.scss';
+@use '../../components/ui/btns/btn.scss';
+@use '../../components/sidebar/Sidebar.scss';
+@use '../../layout/USer/UserLayout.scss';
+@use '../../components/Products/Product.scss';
+@use '../../pages/Basket.scss';
+
+
+.notfound{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

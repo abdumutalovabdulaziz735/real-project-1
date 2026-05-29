@@ -1,0 +1,117 @@
+.basket {
+  &_title {
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 120%;
+    color: #000;
+    margin-top: 40px;
+  }
+  &_box {
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    gap: 30px;
+  }
+  &_card {
+    max-width: 700px;
+    width: 100%;
+    border-radius: 10px;
+    display: flex;
+    box-shadow: 0px 0px 20px 0px #fe724c66;
+    background-repeat: 20px;
+    align-items: center;
+    position: relative;
+    padding-right: 30px;
+    &_img {
+      width: 150px;
+      height: 120px;
+      object-fit: cover;
+      object-position: center;
+      background-repeat: 20px;
+      border-radius: 10px;
+    }
+  }
+  &_info {
+    margin-left: 30px;
+    &_title {
+      font-weight: 600;
+      font-weight: 24px;
+      line-height: 100%;
+      color: black;
+      margin-bottom: 12px;
+    }
+    &_price {
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 100%;
+      color: #fe724c;
+    }
+  }
+  &_btns {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    &_minus,
+    &_plus {
+      width: 35px;
+      height: 35px;
+      background-repeat: 50%;
+      background-color: #fe724c;
+      color: white;
+      font-size: 25px;
+      border-radius: 50%;
+    }
+    &_minus {
+      background-color: unset;
+      border: 2px solid #fe724c;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+    }
+    &_amount {
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 100%;
+    }
+    &_del {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      img {
+        width: 20px;
+      }
+    }
+  }
+  &_total {
+    max-width: 700px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    &_card {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 0;
+      &:nth-child(2) {
+        border-bottom: 1px solid #bababb;
+        border-top: 1px solid #bababb;
+      }
+    }
+    &_title {
+      font-weight: 600;
+      font-size: 20px;
+      left: 100%;
+    }
+    &_price {
+      color: #fe724c;
+    }
+  }
+}
+.span {
+  height: 2px;
+  background-color: #fe724c;
+  width: 16px;
+  display: block;
+}

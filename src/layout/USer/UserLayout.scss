@@ -1,0 +1,27 @@
+// .user {
+//   display: flex;
+//   align-items: flex-start; 
+
+//   &_right {
+//     flex: 1;         
+//     height: 100vh;
+//     overflow-y: auto;  
+//     padding: 40px 60px;
+
+//   }
+// }
+
+
+.user {
+    display: flex;
+    align-items: flex-start;
+    height: 100vh;     
+    overflow: hidden;   
+
+    &_right {
+        flex: 1;
+        height: 100vh;
+        overflow-y: auto;  
+        padding: 40px 60px;
+    }
+}

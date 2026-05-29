@@ -1,0 +1,22 @@
+.btn {
+  background: #fe724c;
+  border-radius: 28px;
+  font-weight: 600;
+  font-size: 15px;
+  text-transform: uppercase;
+  color: white;
+  box-shadow: 0px 10px 40px 0px #7A81BE29;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+//  &:disabled{
+//   background-color: #fe734c5a;
+//   cursor: not-allowed;
+//   &:active{
+//     transform: unset;
+//     opacity: 1;
+//   }
+//  }
+}
